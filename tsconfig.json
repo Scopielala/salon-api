@@ -1,0 +1,24 @@
+// Purpose: Configures strict NodeNext compilation for application source into dist. Supports mixed-source migration and production builds.
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "ES2022",
+    "types": ["node"],
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "allowJs": true,
+    "checkJs": false,
+    "noEmitOnError": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+  },
+  "include": ["src/**/*.ts", "src/**/*.js"],
+  "exclude": ["node_modules", "dist"]
+}

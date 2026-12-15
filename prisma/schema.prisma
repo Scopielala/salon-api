@@ -1,3 +1,4 @@
+// Purpose: Defines PostgreSQL models, relations, enums, and constraints. Drives Prisma client generation and database migrations.
 // This is your Prisma schema file,
 // learn more about it in the docs: https://pris.ly/d/prisma-schema
 

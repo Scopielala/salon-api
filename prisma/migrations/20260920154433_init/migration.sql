@@ -1,3 +1,4 @@
+-- Purpose: Creates the initial barber, service, and service-record tables and constraints. Establishes the database foundation for the API.
 -- CreateTable
 CREATE TABLE "barbers" (
     "id" SERIAL NOT NULL,

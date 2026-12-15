@@ -1,3 +1,4 @@
+-- Purpose: Adds appointment status, multi-service bookings, and price snapshots. Supports client booking and staff scheduling workflows.
 -- CreateEnum
 CREATE TYPE "AppointmentStatus" AS ENUM ('pending', 'confirmed', 'in_progress', 'completed', 'cancelled', 'no_show');
 

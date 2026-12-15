@@ -1,3 +1,4 @@
+-- Purpose: Adds hashed refresh-session persistence and lookup indexes. Supports token rotation and revocation.
 CREATE TABLE "refresh_sessions" (
     "id" SERIAL NOT NULL,
     "familyId" TEXT NOT NULL,

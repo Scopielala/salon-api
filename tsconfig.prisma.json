@@ -1,0 +1,10 @@
+// Purpose: Typechecks the root-level Prisma CLI config separately from application output. Extends the main TypeScript compiler settings.
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "."
+  },
+  "include": ["prisma7.config.ts"],
+  "exclude": ["node_modules", "dist"]
+}

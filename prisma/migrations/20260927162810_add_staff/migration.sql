@@ -1,3 +1,4 @@
+-- Purpose: Adds staff accounts and unique email storage. Supports staff authentication and administration.
 -- CreateTable
 CREATE TABLE "staff" (
     "id" SERIAL NOT NULL,

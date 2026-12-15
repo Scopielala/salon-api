@@ -1,3 +1,4 @@
+-- Purpose: Adds client identity storage and unique phone numbers. Supports phone-based client registration.
 -- CreateTable
 CREATE TABLE "clients" (
     "id" SERIAL NOT NULL,
